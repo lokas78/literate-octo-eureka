@@ -1,0 +1,209 @@
+[
+  {
+    "src": "D:\\Temp\\Import_Images\\20170131_153507_7fp648010R.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110439_r3er8pcfim.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:14.929316",
+    "src_hash": "e8b14a10a9d08dedb4d1b13864ada833"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20161103_104331_7Q2T4D0595.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110431_jjft1e5ljt.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:14.929711",
+    "src_hash": "83f0c6ee22d8e49b83eda2e67b67fbbd"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20160501_131245_Q37u85663u.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110427_2u5lqa5ivn.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:14.929744",
+    "src_hash": "f839d8fce3115766577ea50adcfbd458"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20160101_143320_b56Q84t698.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110420_t9xj6x0wub.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:14.930397",
+    "src_hash": "4a10a4d7cc854e2cf243fe761110f845"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20171119_211115_ae18z14579.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110456_krcmuoi0b6.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:14.947490",
+    "src_hash": "dcc27e7e74b7486b31fc8978f1bf420d"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20210501_120635_627518PC9O.JPG",
+    "dst": "D:\\Temp\\Import_test\\20250609_110506_wq7mi4jnxz.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:14.963484",
+    "src_hash": "600533bf7e914b83ac73562630745794"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20170606_180740_65734u63YH.JPG",
+    "dst": "D:\\Temp\\Import_test\\20250609_110448_kr0bt3ocpw.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:14.971516",
+    "src_hash": "b9b6cbab24722e8db238d74279233551"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20170606_175436_6R13EN2875.JPG",
+    "dst": "D:\\Temp\\Import_test\\20250609_110448_a6a070tpl2.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:14.982081",
+    "src_hash": "6321ee38e0151b66f6ab0dde01fd2e46"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20210502_184405_85u7u479N6.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110506_b8wc1djh24.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:14.993363",
+    "src_hash": "d20d10f42340230db2633f41eb43753c"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20210511_101737_532086Yo8k.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110506_p637m864eu.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:15.037598",
+    "src_hash": "1b743a16fca518e1be8dc38fcc926899"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20210829_124659_L2r009861v.jpeg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110529_leh0glkyhq.jpeg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:15.065075",
+    "src_hash": "290efca83c6ad47884c79f3d0d99474f"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20231030_221712_4H49Y1500P.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110558_80palkkqa8.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:15.099656",
+    "src_hash": "1897652c7bf4326f77439bfd58157adb"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20231030_221715_j63179z9S6.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110558_ly7uk1bbly.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:15.123196",
+    "src_hash": "541f1a57d7d5ac37f34ed4e6a2efe254"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20231030_221736_K25V714s59.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110558_dkrfiehme8.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:15.170875",
+    "src_hash": "8bcfcfc6745b99b05f0fbf038c4aebaa"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20231029_192101_6974E23Bn6.mp4",
+    "dst": "D:\\Temp\\Import_test\\20190821_150945_2ssf5wtirb.mp4",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:15.738411",
+    "src_hash": "2951951a939f6856f7a62fe2fed1dfde"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20231213_160828_4IZ9344s04.mp4",
+    "dst": "D:\\Temp\\Import_test\\20231213_160828_sol8z8nfsy.mp4",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:15.824106",
+    "src_hash": "5ead9aa22e7c804b2a7654fc8bbc8ce5"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20231029_192126_fj0082481s.mp4",
+    "dst": "D:\\Temp\\Import_test\\20190526_171919_4lmp153vup.mp4",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": false,
+    "timestamp": "2025-06-15T21:21:15.841114",
+    "src_hash": "84fa6b223c058dd9dc67b56050d400e0"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20231226_193228_632S19mx75.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110622_kl7bcnts41.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:16.041428",
+    "src_hash": "dd5d58692dcf19c84c99dde82f43fa1d"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20231029_192032_57Qe3926Y9.mp4",
+    "dst": "D:\\Temp\\Import_test\\20191024_160740_xtghv8p61p.mp4",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": false,
+    "timestamp": "2025-06-15T21:21:16.079447",
+    "src_hash": "aced75e07ea7b8a2f07e4de9a9f4222d"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20231226_193236_654826PeG3.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110622_irgkgwroqi.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:16.104588",
+    "src_hash": "777c5357c0e34e927d94a5de214ee080"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20240406_124934_1P06809n1H.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110636_y8ngier6nw.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:16.158608",
+    "src_hash": "f32f007727dc1588dcbb8c00b213a52d"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20240406_132706_Z259m30N53.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110636_zmdzxv3sij.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": true,
+    "timestamp": "2025-06-15T21:21:16.241592",
+    "src_hash": "1c474fc974f77f138eef8cc63601bc01"
+  },
+  {
+    "src": "D:\\Temp\\Import_Images\\20240924_205355_73Lb826y31.jpg",
+    "dst": "D:\\Temp\\Import_test\\20250609_110641_torstcuylc.jpg",
+    "operation_type": "COPY",
+    "is_xmp": false,
+    "completed": false,
+    "timestamp": "2025-06-15T21:21:16.319015",
+    "src_hash": "f7a7d5cae2c22d807c74cbab3531df72"
+  }
+]
